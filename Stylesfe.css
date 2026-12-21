@@ -1,0 +1,70 @@
+ body {
+    background-color:#f9e4bc;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+color: black;
+ }
+h1{
+color:black;
+font-size: 60px;
+text-align: center;
+}
+main {
+    text-align: center;
+    border: 4px solid #887333; 
+    max-width: 500px;
+     padding-top: 0rem;
+    padding-right: 2rem;
+    padding-left: 4px;
+    margin: 0 auto;
+    
+}
+header {
+    text-align: center;
+    padding: 2rem 9rem;
+    border-bottom: 4px solid #887333;
+   
+}
+a{ 
+    color: #887333;
+}
+nav {
+    text-align: right;
+}
+h2 {
+    text-align: center;
+}
+footer {
+    text-align: center;
+    padding: 1rem;
+}
+.titulodemetodo {
+    font-size: 25px;
+    
+    color: #887333;
+}
+.precio {
+    color:black;
+    padding: 1rem
+}
+
+.contadordetazas {
+    text-align: center;
+    color:green;
+ 
+}
+button {
+    padding: 20px;
+    background-color: #887333;
+    display: block;
+    margin-top: 1rem;
+    padding: 0.5rem 1.20rem;
+    margin: 1rem auto 0; /* top 1rem, left/right auto, bottom 0 */
+    
+}
+.contadornumerico {
+    color: black;
+}
+
+#contadornumerico {
+    color: black;
+}
